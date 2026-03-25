@@ -1,22 +1,22 @@
 
 # Flask AI Chatbot
 
-This project is a simple AI chatbot application built using Flask, Cohere AI API, and SQLite for session management. The chatbot allows users to interact with the AI to generate responses based on their input.
-
+This project is a simple AI chatbot application built with Flask and the Cohere AI API.  
+Users can interact with the chatbot through a web interface, and the AI generates responses based on the conversation.
 
 ## Features
 
-- Integration with Cohere AI API for generating chatbot responses
-- Simple web interface using HTML and CSS
-  
+- AI powered responses using Cohere API
+- Simple web interface built with Flask
+- Chat history stored using Flask sessions
+
 ## Technologies Used
 
 - Python
 - Flask
 - Cohere AI API
-- SQLite
-- HTML/CSS
-- WTForms for form validation
+- HTML / CSS
+- WTForms
 
   
 ## Installation
